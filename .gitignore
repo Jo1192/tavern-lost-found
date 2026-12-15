@@ -1,0 +1,6 @@
+hidden/
+toolchain/
+*.mp4
+__pycache__/
+*.pyc
+SUBMISSION*.md
